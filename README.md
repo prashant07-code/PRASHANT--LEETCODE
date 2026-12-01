@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0040-combination-sum-ii) |
 | [0049-group-anagrams](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0063-unique-paths-ii) |
+| [0169-majority-element](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0455-assign-cookies) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0049-group-anagrams) |
 | [0142-linked-list-cycle-ii](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0349-intersection-of-two-arrays) |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Enumeration
@@ -138,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0349-intersection-of-two-arrays) |
@@ -225,4 +229,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0316-remove-duplicate-letters) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
