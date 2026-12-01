@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0697-degree-of-an-array](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0697-degree-of-an-array) |
+| [0705-design-hashset](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0705-design-hashset) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1470-shuffle-the-array](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/1470-shuffle-the-array) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0697-degree-of-an-array](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0697-degree-of-an-array) |
+| [0705-design-hashset](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0705-design-hashset) |
 | [3483-unique-3-digit-even-numbers](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/3483-unique-3-digit-even-numbers) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -200,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0021-merge-two-sorted-lists) |
 | [0142-linked-list-cycle-ii](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0142-linked-list-cycle-ii) |
+| [0705-design-hashset](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0705-design-hashset) |
 | [0876-middle-of-the-linked-list](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0876-middle-of-the-linked-list) |
 ## Quicksort
 |  |
@@ -237,4 +240,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0169-majority-element) |
+## Design
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0705-design-hashset) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
