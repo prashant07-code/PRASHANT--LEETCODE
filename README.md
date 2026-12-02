@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0697-degree-of-an-array](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0705-design-hashset) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0912-sort-an-array](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0912-sort-an-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1470-shuffle-the-array](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/1470-shuffle-the-array) |
 | [1920-build-array-from-permutation](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/1920-build-array-from-permutation) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0455-assign-cookies) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0912-sort-an-array](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0912-sort-an-array) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Number Theory
 |  |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0169-majority-element) |
+| [0912-sort-an-array](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0912-sort-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -248,4 +251,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0705-design-hashset) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
