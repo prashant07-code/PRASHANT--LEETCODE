@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0040-combination-sum-ii) |
 | [0049-group-anagrams](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0063-unique-paths-ii) |
+| [0075-sort-colors](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0349-intersection-of-two-arrays) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0005-longest-palindromic-substring) |
 | [0027-remove-element](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0075-sort-colors) |
 | [0142-linked-list-cycle-ii](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0142-linked-list-cycle-ii) |
 | [0345-reverse-vowels-of-a-string](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0349-intersection-of-two-arrays) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0242-valid-anagram) |
@@ -209,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0455-assign-cookies) |
 ## Bracket Sequences
 |  |
@@ -271,4 +275,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0912-sort-an-array) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/prashant07-code/PRASHANT--LEETCODE/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
